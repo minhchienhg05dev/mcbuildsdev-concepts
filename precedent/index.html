@@ -3,113 +3,142 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Precedent — Give Your Coding Agent Real Architecture Evidence</title>
+  <title>Precedent — Architectural Decision Evidence for Coding Agents</title>
   <script src="https://cdn.tailwindcss.com"></script>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,700;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
-    body { font-family: 'Plus Jakarta Sans', sans-serif; }
-    .font-mono-code { font-family: 'JetBrains Mono', monospace; }
+    body {
+      background-color: #f4f1ea;
+      color: #141413;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .serif { font-family: 'Newsreader', serif; }
+    .mono { font-family: 'IBM Plex Mono', monospace; }
   </style>
 </head>
-<body class="bg-white text-slate-900 antialiased">
+<body class="antialiased selection:bg-red-200">
 
   <!-- Concept Banner -->
-  <div class="border-b border-blue-200 bg-blue-50 px-4 py-2 text-center text-xs text-slate-700">
-    Split-Hero Redesign Concept for <strong>Precedent</strong> by
-    <a href="https://minhchienhg05dev.github.io/mcbuildsdev-portfolio/" target="_blank" rel="noopener noreferrer" class="font-bold text-blue-600 underline">mcbuildsdev</a>
-    · Shipped in 24–48h ($120 Hero / $250 Full)
+  <div class="border-b border-stone-900/20 bg-stone-900 px-4 py-1.5 text-center text-[11px] text-stone-200">
+    Editorial Engineering Monograph Concept for <strong>Precedent</strong> · By
+    <a href="https://minhchienhg05dev.github.io/mcbuildsdev-portfolio/" target="_blank" rel="noopener noreferrer" class="font-bold text-red-400 underline">mcbuildsdev</a>
   </div>
 
-  <!-- Header -->
-  <header class="border-b border-slate-200 bg-white">
+  <!-- Editorial Masthead -->
+  <header class="border-b-2 border-stone-900">
     <div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
-      <div class="font-mono-code text-base font-bold text-slate-900">precedent<span class="text-blue-600">#</span></div>
-      <div class="flex items-center gap-6 text-xs font-semibold text-slate-600">
-        <a href="https://precedents.dev/" target="_blank" rel="noopener noreferrer" class="hover:text-slate-900">Catalogue</a>
-        <a href="https://precedents.dev/" target="_blank" rel="noopener noreferrer" class="rounded-lg bg-slate-900 px-4 py-2 text-white hover:bg-blue-600">Connect MCP</a>
+      <div class="flex items-baseline gap-3">
+        <span class="mono text-lg font-semibold tracking-tight">PRECEDENT<span class="text-red-600">#</span></span>
+        <span class="hidden mono text-[11px] uppercase tracking-widest text-stone-500 sm:inline">Production Decision Corpus · 38+ Cited Records</span>
+      </div>
+      <div class="flex items-center gap-5 mono text-xs">
+        <a href="https://precedents.dev/" target="_blank" rel="noopener noreferrer" class="hover:text-red-600">Browse Catalogue</a>
+        <a href="https://precedents.dev/" target="_blank" rel="noopener noreferrer" class="border border-stone-900 bg-stone-900 px-3.5 py-2 text-stone-50 hover:bg-red-600 hover:border-red-600">
+          Get MCP Key →
+        </a>
       </div>
     </div>
   </header>
 
-  <!-- Split Hero Fixing "Empty Right Void & Buried Diagram" -->
-  <section class="mx-auto max-w-6xl px-6 py-16 md:py-24">
-    <div class="grid items-center gap-12 lg:grid-cols-12">
-      <!-- Left Pitch -->
+  <!-- Editorial Split Hero with Interactive Comparison Switcher -->
+  <main class="mx-auto max-w-6xl px-6 py-12 md:py-16">
+    <div class="grid gap-12 border-b-2 border-stone-900 pb-14 lg:grid-cols-12">
+      <!-- Left Editorial Column -->
       <div class="lg:col-span-6">
-        <span class="inline-block rounded-full border border-slate-200 bg-slate-50 px-3 py-1 font-mono-code text-xs font-semibold text-blue-600">
-          MCP SERVER · ARCHITECTURE RECORDS
-        </span>
-
-        <h1 class="mt-5 text-4xl font-extrabold tracking-tight text-slate-900 sm:text-5xl sm:leading-[1.08]">
-          Your Coding Agent Designs From Memory. <span class="text-blue-600">Give It Evidence.</span>
+        <p class="mono text-xs font-semibold uppercase tracking-widest text-red-700">Issue 01 · Architecture Evidence MCP</p>
+        <h1 class="serif mt-4 text-4xl font-bold leading-[1.06] tracking-tight text-stone-950 sm:text-6xl">
+          Your agent designs from memory. <em>Give it evidence.</em>
         </h1>
-
-        <p class="mt-5 text-base leading-relaxed text-slate-600">
-          Ask an agent for a job queue and it hallucinates 9 services. Precedent plugs into Claude, Cursor, or Windsurf via MCP with verified production trade-offs from real engineering teams.
+        <p class="mt-5 max-w-lg text-base leading-relaxed text-stone-700">
+          Ask an LLM for a job queue and it hallucinates a gateway, five microservices, and a search cluster. Precedent equips Claude &amp; Cursor with cited records of what real teams shipped instead — and what it cost.
         </p>
 
-        <!-- 1-Click MCP Snippet -->
-        <div class="mt-7 flex items-center justify-between rounded-xl border border-slate-200 bg-slate-950 px-4 py-3 text-xs text-slate-200">
-          <code class="font-mono-code">npx -y @precedent/mcp-server</code>
-          <button id="copy-mcp" type="button" class="rounded-lg bg-blue-600 px-3 py-1.5 font-semibold text-white hover:bg-blue-500">Copy</button>
+        <div class="mt-7 flex items-center justify-between border-2 border-stone-900 bg-white px-4 py-3">
+          <code class="mono text-xs text-stone-900">npx -y @precedent/mcp-server</code>
+          <button id="copy-mcp" type="button" class="mono bg-stone-900 px-3 py-1.5 text-xs font-semibold text-white hover:bg-red-600">
+            COPY
+          </button>
         </div>
 
-        <div class="mt-6 grid grid-cols-3 gap-4 border-t border-slate-200 pt-6">
+        <div class="mt-7 grid grid-cols-3 gap-4 border-t border-stone-400 pt-5">
           <div>
-            <p class="font-mono-code text-xl font-bold text-slate-900">3.9 vs 5.4</p>
-            <p class="text-xs text-slate-500">Fewer parts (small)</p>
+            <p class="serif text-2xl font-bold">3.9 vs 5.4</p>
+            <p class="mono text-[11px] text-stone-600">Small-system parts</p>
           </div>
           <div>
-            <p class="font-mono-code text-xl font-bold text-blue-600">6.6 vs 10.0</p>
-            <p class="text-xs text-slate-500">Fewer parts (large)</p>
+            <p class="serif text-2xl font-bold text-red-700">6.6 vs 10.0</p>
+            <p class="mono text-[11px] text-stone-600">Large-system parts</p>
           </div>
           <div>
-            <p class="font-mono-code text-xl font-bold text-slate-900">45 / 56</p>
-            <p class="text-xs text-slate-500">Judge preference</p>
+            <p class="serif text-2xl font-bold">45 / 56</p>
+            <p class="mono text-[11px] text-stone-600">Judge preference</p>
           </div>
         </div>
       </div>
 
-      <!-- Right: Side-by-Side Architecture Comparison Brought Above the Fold -->
+      <!-- Right: Interactive Cited Evidence Spec Sheet -->
       <div class="lg:col-span-6">
-        <div class="rounded-3xl border border-slate-200 bg-slate-50 p-6 shadow-xl shadow-slate-900/5">
-          <div class="grid gap-4 sm:grid-cols-2">
-            <!-- Without Precedent -->
-            <div class="rounded-2xl border border-rose-200 bg-white p-5">
-              <span class="font-mono-code text-[11px] font-bold uppercase text-rose-600">From Memory (Bloated)</span>
-              <ul class="mt-4 space-y-2 font-mono-code text-xs text-slate-600">
-                <li class="rounded bg-rose-50 px-2.5 py-1.5">API Gateway</li>
-                <li class="rounded bg-rose-50 px-2.5 py-1.5">5 Microservices</li>
-                <li class="rounded bg-rose-50 px-2.5 py-1.5">Message Bus + Cache</li>
-                <li class="rounded bg-rose-50 px-2.5 py-1.5">Search Cluster</li>
-              </ul>
+        <div class="border-2 border-stone-900 bg-[#fbf9f4] p-6">
+          <div class="flex items-center justify-between border-b border-stone-300 pb-3">
+            <span class="mono text-xs font-semibold uppercase text-stone-700">Brief: "Design a Background Job Queue"</span>
+            <div class="inline-flex border border-stone-900 text-[11px] mono">
+              <button data-mode="memory" class="px-3 py-1 text-stone-700 hover:bg-stone-200">From Memory</button>
+              <button data-mode="precedent" class="bg-stone-900 px-3 py-1 font-semibold text-white">With Precedent</button>
             </div>
+          </div>
 
-            <!-- With Precedent -->
-            <div class="rounded-2xl border-2 border-blue-600 bg-white p-5 shadow-md shadow-blue-600/10">
-              <span class="font-mono-code text-[11px] font-bold uppercase text-blue-600">With Precedent (Verified)</span>
-              <ul class="mt-4 space-y-2 font-mono-code text-xs text-slate-800">
-                <li class="rounded bg-blue-50 px-2.5 py-1.5 font-semibold">Application Monolith</li>
-                <li class="rounded bg-blue-50 px-2.5 py-1.5 font-semibold">Postgres Job Table</li>
-                <li class="rounded border border-blue-200 bg-white px-2.5 py-1.5 text-[11px] text-slate-500">Cited: 37signals solid-queue #d1</li>
-              </ul>
+          <div id="panel-memory" class="mt-5 hidden space-y-2.5">
+            <p class="mono text-xs font-semibold text-red-700">9 COMPONENTS · UNGROUNDED OVER-ENGINEERING</p>
+            <div class="grid grid-cols-2 gap-2 mono text-xs">
+              <div class="border border-red-300 bg-red-50 p-2.5">API Gateway</div>
+              <div class="border border-red-300 bg-red-50 p-2.5">5 Microservices</div>
+              <div class="border border-red-300 bg-red-50 p-2.5">Kafka Message Bus</div>
+              <div class="border border-red-300 bg-red-50 p-2.5">Redis + Search Cluster</div>
+            </div>
+            <p class="text-xs italic text-stone-600">Zero cited production failures or maintenance cost justification.</p>
+          </div>
+
+          <div id="panel-precedent" class="mt-5 space-y-4">
+            <p class="mono text-xs font-semibold text-emerald-800">3 COMPONENTS · CITED PRODUCTION RECORD</p>
+            <div class="grid grid-cols-3 gap-2 mono text-xs">
+              <div class="border-2 border-stone-900 bg-white p-3 font-semibold">Rails / App</div>
+              <div class="border-2 border-stone-900 bg-white p-3 font-semibold">Postgres DB</div>
+              <div class="border-2 border-stone-900 bg-amber-100 p-3 font-semibold">Jobs Table</div>
+            </div>
+            <div class="border-l-2 border-red-600 bg-white p-4 text-xs">
+              <p class="mono text-[11px] font-semibold text-red-700">CITATION: 37signals-2023-solid-queue#d1</p>
+              <p class="mt-1.5 leading-relaxed text-stone-700">
+                <strong>Chosen:</strong> Run background queues directly in Postgres/MySQL with Solid Queue; skip Redis &amp; dedicated brokers until throughput demands it.
+              </p>
             </div>
           </div>
         </div>
       </div>
     </div>
-  </section>
+  </main>
 
   <script>
+    const btns = document.querySelectorAll('[data-mode]');
+    const mem = document.getElementById('panel-memory');
+    const prec = document.getElementById('panel-precedent');
+    btns.forEach((b) => {
+      b.addEventListener('click', () => {
+        const mode = b.getAttribute('data-mode');
+        btns.forEach((x) => {
+          x.classList.remove('bg-stone-900', 'text-white', 'font-semibold');
+          x.classList.add('text-stone-700');
+        });
+        b.classList.add('bg-stone-900', 'text-white', 'font-semibold');
+        mem.classList.toggle('hidden', mode !== 'memory');
+        prec.classList.toggle('hidden', mode !== 'precedent');
+      });
+    });
+
     const copyBtn = document.getElementById('copy-mcp');
     copyBtn.addEventListener('click', async () => {
-      try {
-        await navigator.clipboard.writeText('npx -y @precedent/mcp-server');
-        copyBtn.textContent = 'Copied!';
-        setTimeout(() => (copyBtn.textContent = 'Copy'), 1500);
-      } catch {
-        copyBtn.textContent = 'Copied!';
-      }
+      try { await navigator.clipboard.writeText('npx -y @precedent/mcp-server'); } catch {}
+      copyBtn.textContent = 'COPIED';
+      setTimeout(() => (copyBtn.textContent = 'COPY'), 1500);
     });
   </script>
 </body>

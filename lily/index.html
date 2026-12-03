@@ -3,85 +3,145 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>LILY Labs — Deploy C, C++, JS &amp; Rust Apps Without Docker</title>
+  <title>LILY Labs — Zero-Docker Bare-Metal Runtime for C, C++, JS &amp; Rust</title>
   <script src="https://cdn.tailwindcss.com"></script>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
   <style>
-    body { font-family: 'Plus Jakarta Sans', sans-serif; }
-    .font-mono-code { font-family: 'JetBrains Mono', monospace; }
+    body { background: #09090b; color: #f4f4f5; font-family: 'Space Mono', monospace; overflow-x: hidden; }
+    .syne { font-family: 'Syne', sans-serif; }
   </style>
 </head>
-<body class="bg-white text-slate-900 antialiased">
+<body class="antialiased selection:bg-lime-400 selection:text-zinc-950">
 
   <!-- Concept Banner -->
-  <div class="border-b border-blue-200 bg-blue-50 px-4 py-2 text-center text-xs text-slate-700">
-    CLI + Dashboard Hero Upgrade Concept for <strong>LILY Labs</strong> by
-    <a href="https://minhchienhg05dev.github.io/mcbuildsdev-portfolio/" target="_blank" rel="noopener noreferrer" class="font-bold text-blue-600 underline">mcbuildsdev</a>
-    · Shipped in 24h ($120 Hero Upgrade)
+  <div class="border-b border-lime-400/30 bg-lime-400/10 px-4 py-1.5 text-center text-[11px] text-lime-300">
+    Systems-Runtime Concept for <strong>LILY Labs</strong> · By
+    <a href="https://minhchienhg05dev.github.io/mcbuildsdev-portfolio/" target="_blank" rel="noopener noreferrer" class="font-bold underline">mcbuildsdev</a>
   </div>
 
-  <!-- Navbar -->
-  <header class="border-b border-slate-200 bg-white">
+  <!-- Brutalist 1px Grid Header -->
+  <header class="border-b border-zinc-800">
     <div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
-      <div class="font-mono-code text-lg font-extrabold tracking-tight">LILY<span class="text-blue-600">.</span></div>
-      <div class="flex items-center gap-4 text-xs font-semibold">
-        <a href="https://lilylabs.io/" target="_blank" rel="noopener noreferrer" class="text-slate-600 hover:text-slate-900">Docs</a>
-        <a href="https://lilylabs.io/get-started.md" target="_blank" rel="noopener noreferrer" class="rounded-xl bg-slate-900 px-4 py-2 text-white hover:bg-blue-600">Deploy First App →</a>
+      <div class="syne text-xl font-extrabold tracking-tight">LILY<span class="text-lime-400">_OS</span></div>
+      <div class="flex items-center gap-5 text-xs">
+        <a href="https://lilylabs.io/" target="_blank" rel="noopener noreferrer" class="text-zinc-400 hover:text-lime-400">DOCS</a>
+        <a href="https://lilylabs.io/get-started.md" target="_blank" rel="noopener noreferrer" class="border border-lime-400 bg-lime-400 px-4 py-2 font-bold text-zinc-950 hover:bg-white">
+          DEPLOY NOW →
+        </a>
       </div>
     </div>
   </header>
 
-  <!-- Split Hero Replacing Abstract Monolith with Live lly CLI + Dashboard -->
-  <section class="mx-auto max-w-6xl px-6 py-16 md:py-24">
-    <div class="grid items-center gap-12 lg:grid-cols-12">
-      <div class="lg:col-span-6">
-        <span class="inline-block rounded-full border border-slate-200 bg-slate-50 px-3.5 py-1 font-mono-code text-xs font-semibold text-blue-600">
-          NO DOCKER · NO KUBERNETES · ONE CLI
+  <!-- Industrial Hero with Three.js Edge Mesh + Interactive Language Switcher -->
+  <main class="mx-auto max-w-6xl px-6 py-12 md:py-16">
+    <div class="grid border border-zinc-800 lg:grid-cols-12">
+      <!-- Left Systems Pitch -->
+      <div class="border-b border-zinc-800 p-7 lg:col-span-6 lg:border-r lg:border-b-0 lg:p-10">
+        <span class="inline-block border border-lime-400/40 bg-lime-400/10 px-2.5 py-1 text-[11px] text-lime-300">
+          0 DOCKERFILES · 0 KUBERNETES YAML
         </span>
-        <h1 class="mt-5 text-4xl font-extrabold tracking-tight text-slate-900 sm:text-5xl sm:leading-[1.08]">
-          Deploy C, C++, JS &amp; Rust Apps in <span class="text-blue-600">One Command.</span>
+        <h1 class="syne mt-5 text-4xl font-extrabold leading-[1.02] text-white sm:text-5xl">
+          SHIP NATIVE CODE. SKIP THE CONTAINER TAX.
         </h1>
-        <p class="mt-5 text-base leading-relaxed text-slate-600">
-          Skip writing Dockerfiles and YAML manifests. Point <code class="rounded bg-slate-100 px-1.5 py-0.5 text-xs">lly</code> at your repo and get an isolated, auto-scaled endpoint in seconds — built for developers and AI coding agents.
+        <p class="mt-5 text-xs leading-relaxed text-zinc-400 sm:text-sm">
+          Point <span class="text-lime-400">lly</span> at C, C++, JS, or Rust. Get isolated bare-metal micro-sandboxes with 12ms cold starts — engineered for humans and autonomous coding agents.
         </p>
 
-        <div class="mt-7 flex items-center justify-between rounded-xl border border-slate-200 bg-slate-950 px-4 py-3 text-xs text-slate-200">
-          <code class="font-mono-code">curl -fsSL https://lilylabs.io/install.sh | sh &amp;&amp; lly deploy</code>
-          <button id="copy-lly" type="button" class="rounded-lg bg-blue-600 px-3 py-1.5 font-semibold text-white hover:bg-blue-500">Copy</button>
+        <!-- Interactive Language Tabs -->
+        <div class="mt-7 flex flex-wrap gap-2 text-xs">
+          <button data-lang="rust" class="border border-lime-400 bg-lime-400 px-3 py-1.5 font-bold text-zinc-950">Rust</button>
+          <button data-lang="cpp" class="border border-zinc-700 px-3 py-1.5 text-zinc-300 hover:border-lime-400">C++</button>
+          <button data-lang="c" class="border border-zinc-700 px-3 py-1.5 text-zinc-300 hover:border-lime-400">C</button>
+          <button data-lang="js" class="border border-zinc-700 px-3 py-1.5 text-zinc-300 hover:border-lime-400">JS / TS</button>
+        </div>
+
+        <div class="mt-4 border border-zinc-800 bg-black p-4 text-xs">
+          <p class="text-zinc-500">$ lly deploy <span id="cli-flag">--target rust</span></p>
+          <p id="cli-detect" class="mt-1.5 text-lime-300">→ Detected Cargo.toml · Building release binary...</p>
+          <p id="cli-result" class="mt-1 text-emerald-400">✓ Live on https://edge-rs.lilylabs.app (Cold start: 11ms)</p>
         </div>
       </div>
 
-      <!-- Right: Live CLI + Deployment Card -->
-      <div class="lg:col-span-6">
-        <div class="rounded-3xl border border-slate-200 bg-slate-950 p-6 text-slate-100 shadow-2xl shadow-slate-900/15">
-          <div class="flex items-center justify-between border-b border-slate-800 pb-3 font-mono-code text-xs text-slate-400">
-            <span>lly deploy --lang rust</span>
-            <span class="rounded bg-emerald-500/20 px-2 py-0.5 text-emerald-300">Live · 410ms</span>
-          </div>
-          <div class="mt-4 space-y-2 font-mono-code text-xs">
-            <p class="text-slate-400">$ lly deploy</p>
-            <p class="text-cyan-300">→ Detected Cargo.toml (Rust 1.84)</p>
-            <p class="text-slate-300">→ Compiled zero-container binary (no Docker)</p>
-            <p class="text-emerald-400">✓ Deployed to https://api-edge.lilylabs.app</p>
-          </div>
-          <div class="mt-5 grid grid-cols-3 gap-3 rounded-2xl border border-slate-800 bg-slate-900 p-4 text-center text-xs">
-            <div><p class="font-bold text-white">0</p><p class="text-slate-400">Dockerfiles</p></div>
-            <div><p class="font-bold text-cyan-300">12ms</p><p class="text-slate-400">Cold Start</p></div>
-            <div><p class="font-bold text-emerald-400">4 Langs</p><p class="text-slate-400">C/C++/JS/Rust</p></div>
-          </div>
+      <!-- Right: Live Three.js Wireframe Topology Canvas -->
+      <div class="relative flex min-h-[380px] flex-col justify-between bg-zinc-950 p-6 lg:col-span-6">
+        <div class="z-10 flex items-center justify-between text-[11px] text-zinc-400">
+          <span>LILY EDGE TOPOLOGY · THREE.JS</span>
+          <span class="text-lime-400">● 0 CONTAINERS</span>
+        </div>
+        <canvas id="lily-3d" class="absolute inset-0 h-full w-full"></canvas>
+        <div class="z-10 grid grid-cols-3 border border-zinc-800 bg-zinc-950/90 text-center text-xs">
+          <div class="border-r border-zinc-800 p-3"><p class="text-lg font-bold text-lime-400" id="stat-cold">11ms</p><p class="text-[10px] text-zinc-500">COLD START</p></div>
+          <div class="border-r border-zinc-800 p-3"><p class="text-lg font-bold text-white">0 B</p><p class="text-[10px] text-zinc-500">DOCKER IMAGE</p></div>
+          <div class="p-3"><p class="text-lg font-bold text-lime-400">410ms</p><p class="text-[10px] text-zinc-500">GLOBAL DEPLOY</p></div>
         </div>
       </div>
     </div>
-  </section>
+  </main>
+
+  <script type="module">
+    import * as THREE from 'https://esm.sh/three@0.170.0';
+    const canvas = document.getElementById('lily-3d');
+    try {
+      const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true });
+      const scene = new THREE.Scene();
+      const parent = canvas.parentElement;
+      const camera = new THREE.PerspectiveCamera(45, parent.clientWidth / Math.max(parent.clientHeight, 1), 0.1, 100);
+      camera.position.set(0, 1.4, 5.2);
+      camera.lookAt(0, 0, 0);
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+      renderer.setSize(parent.clientWidth, parent.clientHeight, false);
+
+      const box = new THREE.Mesh(
+        new THREE.BoxGeometry(2.1, 2.1, 2.1, 4, 4, 4),
+        new THREE.MeshBasicMaterial({ color: 0xa3e635, wireframe: true, transparent: true, opacity: 0.35 })
+      );
+      scene.add(box);
+
+      const core = new THREE.Mesh(
+        new THREE.OctahedronGeometry(0.95, 0),
+        new THREE.MeshBasicMaterial({ color: 0xffffff, wireframe: true, transparent: true, opacity: 0.65 })
+      );
+      scene.add(core);
+
+      window.addEventListener('resize', () => {
+        camera.aspect = parent.clientWidth / Math.max(parent.clientHeight, 1);
+        camera.updateProjectionMatrix();
+        renderer.setSize(parent.clientWidth, parent.clientHeight, false);
+      });
+
+      const clock = new THREE.Clock();
+      const loop = () => {
+        requestAnimationFrame(loop);
+        const t = clock.getElapsedTime();
+        box.rotation.y = t * 0.25;
+        box.rotation.x = Math.sin(t * 0.3) * 0.2;
+        core.rotation.y = -t * 0.5;
+        renderer.render(scene, camera);
+      };
+      loop();
+    } catch {}
+  </script>
 
   <script>
-    const copyLly = document.getElementById('copy-lly');
-    copyLly.addEventListener('click', async () => {
-      try {
-        await navigator.clipboard.writeText('curl -fsSL https://lilylabs.io/install.sh | sh && lly deploy');
-      } catch {}
-      copyLly.textContent = 'Copied!';
-      setTimeout(() => (copyLly.textContent = 'Copy'), 1500);
+    const langs = {
+      rust: { flag: '--target rust', detect: '→ Detected Cargo.toml · Building release binary...', res: '✓ Live on https://edge-rs.lilylabs.app (Cold start: 11ms)', cold: '11ms' },
+      cpp: { flag: '--target cpp20', detect: '→ Detected CMakeLists.txt · Compiling clang -O3...', res: '✓ Live on https://edge-cpp.lilylabs.app (Cold start: 9ms)', cold: '9ms' },
+      c: { flag: '--target c17', detect: '→ Detected Makefile · Linking static binary...', res: '✓ Live on https://edge-c.lilylabs.app (Cold start: 7ms)', cold: '7ms' },
+      js: { flag: '--target js', detect: '→ Detected package.json · Bundling zero-node isolate...', res: '✓ Live on https://edge-js.lilylabs.app (Cold start: 16ms)', cold: '16ms' }
+    };
+    const btns = document.querySelectorAll('[data-lang]');
+    btns.forEach((b) => {
+      b.addEventListener('click', () => {
+        const key = b.getAttribute('data-lang');
+        btns.forEach((x) => {
+          x.className = 'border border-zinc-700 px-3 py-1.5 text-zinc-300 hover:border-lime-400';
+        });
+        b.className = 'border border-lime-400 bg-lime-400 px-3 py-1.5 font-bold text-zinc-950';
+        document.getElementById('cli-flag').textContent = langs[key].flag;
+        document.getElementById('cli-detect').textContent = langs[key].detect;
+        document.getElementById('cli-result').textContent = langs[key].res;
+        document.getElementById('stat-cold').textContent = langs[key].cold;
+      });
     });
   </script>
 </body>

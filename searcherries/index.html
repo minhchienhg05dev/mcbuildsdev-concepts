@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Searcherries — Track &amp; Boost How AI Agents Recommend Your Brand</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+  <style>
+    body { background: #fffdfb; color: #18181b; font-family: 'Instrument Sans', sans-serif; }
+    .mono { font-family: 'JetBrains Mono', monospace; }
+  </style>
+</head>
+<body class="antialiased selection:bg-rose-200">
+
+  <div class="border-b border-rose-200 bg-rose-50 px-4 py-1.5 text-center text-[11px] font-medium text-rose-900">
+    AI-Visibility Landing Page Concept for <strong>Searcherries</strong> (replacing bare <code>/register</code> wall) · By
+    <a href="https://minhchienhg05dev.github.io/mcbuildsdev-portfolio/" target="_blank" rel="noopener noreferrer" class="font-bold underline">mcbuildsdev</a>
+  </div>
+
+  <header class="border-b border-zinc-200 bg-white">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
+      <div class="flex items-center gap-2 font-bold tracking-tight text-zinc-900">
+        <span class="flex h-7 w-7 items-center justify-center rounded-full bg-rose-600 text-xs text-white">S</span>
+        Searcherries
+      </div>
+      <div class="flex items-center gap-6 text-xs font-semibold text-zinc-600">
+        <a href="#radar" class="hover:text-rose-600">AI Radar</a>
+        <a href="#pricing" class="hover:text-rose-600">Pricing ($10/mo)</a>
+        <a href="https://app.searcherries.com/register" target="_blank" rel="noopener noreferrer" class="rounded-full bg-rose-600 px-4 py-2 text-white hover:bg-zinc-900">
+          Start Tracking →
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-5xl px-6 pt-12 pb-20">
+    <div class="text-center">
+      <span class="mono inline-block rounded-full border border-rose-200 bg-rose-50 px-3.5 py-1 text-[11px] font-semibold text-rose-700">
+        CHATGPT · PERPLEXITY · CLAUDE · GOOGLE SEO
+      </span>
+      <h1 class="mx-auto mt-5 max-w-3xl text-4xl font-bold tracking-tight text-zinc-900 sm:text-5xl sm:leading-[1.08]">
+        See Exactly Why <span class="text-rose-600">AI Search</span> Recommends Your Competitors — Not You.
+      </h1>
+      <p class="mx-auto mt-4 max-w-2xl text-base text-zinc-600">
+        Connect AI visibility scores and live Google Search Console rankings straight to your AI coding or content agent for <strong>$10/month</strong>.
+      </p>
+    </div>
+
+    <div id="radar" class="mt-10 rounded-3xl border border-zinc-200 bg-white p-6 shadow-xl shadow-rose-900/5">
+      <div class="flex flex-col gap-3 sm:flex-row">
+        <input id="domain-input" type="text" value="acme-crm.io" class="flex-1 rounded-2xl border border-zinc-300 bg-zinc-50 px-4 py-3 text-sm font-medium text-zinc-900 focus:border-rose-500 focus:bg-white focus:outline-none" />
+        <button id="scan-btn" type="button" class="rounded-2xl bg-zinc-900 px-6 py-3 text-xs font-bold text-white hover:bg-rose-600">
+          Simulate AI Visibility Check →
+        </button>
+      </div>
+
+      <div class="mt-6 grid gap-4 sm:grid-cols-3">
+        <div class="rounded-2xl border border-zinc-200 bg-zinc-50/70 p-4">
+          <p class="mono text-[11px] text-zinc-500">CHATGPT CITATION SHARE</p>
+          <p id="stat-gpt" class="mt-1.5 text-3xl font-bold text-rose-600">18%</p>
+          <p class="mt-1 text-xs text-zinc-600">Missing in 4/5 buyer comparison prompts</p>
+        </div>
+        <div class="rounded-2xl border border-zinc-200 bg-zinc-50/70 p-4">
+          <p class="mono text-[11px] text-zinc-500">PERPLEXITY RANK</p>
+          <p id="stat-perp" class="mt-1.5 text-3xl font-bold text-zinc-900">#4</p>
+          <p class="mt-1 text-xs text-zinc-600">Cited only on legacy pricing page</p>
+        </div>
+        <div class="rounded-2xl border border-emerald-200 bg-emerald-50/60 p-4">
+          <p class="mono text-[11px] text-emerald-700">AGENT FIX QUEUE</p>
+          <p id="stat-fix" class="mt-1.5 text-3xl font-bold text-emerald-700">6 Tasks</p>
+          <p class="mt-1 text-xs text-emerald-800">Ready to export to your AI agent via MCP</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="pricing" class="mt-10 flex flex-col items-center justify-between gap-6 rounded-3xl bg-zinc-900 p-8 text-white sm:flex-row">
+      <div>
+        <span class="mono text-xs font-semibold text-rose-400">TRANSPARENT LAUNCH PRICING</span>
+        <h2 class="mt-1 text-2xl font-bold">$10/month · Unlimited Prompt Checks</h2>
+        <p class="mt-1 text-sm text-zinc-300">Full AI visibility tracking + SEO keyword gaps + agent-ready MCP API.</p>
+      </div>
+      <a href="https://app.searcherries.com/register" target="_blank" rel="noopener noreferrer" class="shrink-0 rounded-2xl bg-rose-600 px-6 py-3.5 text-sm font-bold text-white hover:bg-rose-500">
+        Create Free Account →
+      </a>
+    </div>
+  </main>
+
+  <script>
+    const samples = [
+      { gpt: '18%', perp: '#4', fix: '6 Tasks' },
+      { gpt: '41%', perp: '#2', fix: '3 Tasks' },
+      { gpt: '9%', perp: '#7', fix: '11 Tasks' }
+    ];
+    let i = 0;
+    document.getElementById('scan-btn').addEventListener('click', () => {
+      i = (i + 1) % samples.length;
+      document.getElementById('stat-gpt').textContent = samples[i].gpt;
+      document.getElementById('stat-perp').textContent = samples[i].perp;
+      document.getElementById('stat-fix').textContent = samples[i].fix;
+    });
+  </script>
+</body>
+</html>
